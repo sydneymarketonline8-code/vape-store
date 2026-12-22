@@ -15,6 +15,12 @@ import { queryCollection, categoryStats, brandSlug, flavourCounts } from '@/lib/
 import { SITE_URL } from '@/lib/site'
 
 // Pre-render every collection slug; unknown slugs render on-demand (≈ fallback: 'blocking').
+// There is deliberately no loading.tsx for this segment. One used to live here,
+// but a loading.tsx wraps the segment in a Suspense boundary, and a streamed
+// response commits HTTP 200 with the fallback before the page resolves — so the
+// notFound() below could not change the status, and every unknown collection,
+// brand and series URL answered 200 instead of 404. This page decides validity
+// itself, so the skeleton and a correct status could not coexist here.
 export const dynamicParams = true
 
 export function generateStaticParams() {
