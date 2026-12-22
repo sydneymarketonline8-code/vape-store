@@ -10,18 +10,20 @@
 // vapehubvapesaustralia.com was retired in the Ausvapeking rebrand, so
 // the origin must not be settable from outside the repo.
 //
-// TEMPORARY (2026-12-23): this should be https://www.ausvapeking.com to match
-// the Ausvapeking rebrand, but ausvapeking.com currently resolves to a separate
-// WordPress/WooCommerce store, NOT this app on Vercel. Pointing the origin there
-// made every canonical, og:url, JSON-LD url and sitemap entry on the live site
-// redirect to that other store, handing it this store's search ranking.
-// Flip this back to the ausvapeking.com origin the moment that domain's DNS
-// points at Vercel — and make www the primary domain there, or switch this to
-// the apex, so canonicals do not point at a host that 308s.
+// NOTE: this origin is correct for the Ausvapeking brand but is AHEAD of DNS.
+// As of 2026-12-23 ausvapeking.com still points at OrangeHost (209.172.2.60),
+// where a separate WordPress/WooCommerce store is served, and www 301s to that
+// apex; this app is served from Vercel. Until ausvapeking.com's DNS is pointed
+// at Vercel, every canonical, og:url, JSON-LD url and sitemap entry here
+// resolves to that other store. Set deliberately, with that understood.
 //
-// To move domains, change this one line. The origin below contains the token
-// "vapesau" (vapehub|vapesau|stralia) — never bulk find/replace that token.
-export const SITE_URL = 'https://www.vapehubvapesaustralia.com'
+// On cutover: make www the primary domain in Vercel (this origin uses www), or
+// change this to the apex — a canonical must not point at a host that 308s.
+// Move MX to a dedicated mail host FIRST: the MX record is the apex itself, so
+// repointing the apex A record breaks every @ausvapeking.com mailbox.
+//
+// To move domains, change this one line.
+export const SITE_URL = 'https://www.ausvapeking.com'
 
 // Brand tagline / logo strapline. Deliberately differentiated from the sibling
 // site aussievapes.com.au (see memory) — do NOT use "Australia's #1 / largest".
