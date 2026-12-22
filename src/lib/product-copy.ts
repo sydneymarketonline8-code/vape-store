@@ -79,7 +79,7 @@ const FLAVOUR_PHRASE: Record<string, string> = {
 /**
  * Unique, spec-driven product copy. Every product gets a different combination of
  * real figures (puff rating, days of use, cost per 1,000 puffs, per-device pack
- * price, saving) and a deterministically chosen sentence structure, so the ~2,000
+ * price, saving) and a deterministically chosen sentence structure, so the 500
  * product pages don't read as one template — near-duplicate copy at scale is a
  * common reason pages get crawled but not indexed. All numbers are derived from
  * the product's own data; nothing is invented.
@@ -105,7 +105,7 @@ export function buildProductDescription(p: Product): string {
   const puffPhrase = puffs ? ` rated for ${puffs.toLocaleString()} puffs` : ''
   const opener = h % 3
   if (opener === 0) {
-    parts.push(`The ${p.name} is ${article} ${noun}${puffPhrase}${brandPrefix}, in stock now at VapeHub.`)
+    parts.push(`The ${p.name} is ${article} ${noun}${puffPhrase}${brandPrefix}, in stock now at Ausvapeking.`)
   } else if (opener === 1) {
     parts.push(`${p.name} — ${article} ${noun}${brandPrefix}${puffPhrase}, available to order online in Australia.`)
   } else {

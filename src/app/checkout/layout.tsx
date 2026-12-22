@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: 'Checkout',
-  description: 'Securely complete your VapeHub order.',
+  description: 'Securely complete your Ausvapeking order.',
   robots: { index: false },
 }
 

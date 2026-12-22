@@ -16,8 +16,8 @@
 // address and be granted admin instantly. Never allowlist a domain you do not
 // control.
 export const ADMIN_EMAILS = [
-  'info@vapehubvapesaustralia.com',
-  'admin@vapehubvapesaustralia.com',
+  'info@ausvapeking.com',
+  'admin@ausvapeking.com',
 ]
 
 export function isAdminEmail(email?: string | null): boolean {

@@ -54,7 +54,7 @@ export default async function BrandHubPage({ params }: { params: Params }) {
     description: seo.metaDescription,
     url: `${SITE_URL}/brands/${brand}`,
     about: { '@type': 'Brand', name: data.brand },
-    isPartOf: { '@type': 'WebSite', name: 'VapeHub', url: SITE_URL },
+    isPartOf: { '@type': 'WebSite', name: 'Ausvapeking', url: SITE_URL },
   }
   const faqJsonLd = {
     '@context': 'https://schema.org',
@@ -128,7 +128,7 @@ export default async function BrandHubPage({ params }: { params: Params }) {
       {/* About + FAQ */}
       <section aria-label={`About ${data.brand}`} className="py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl font-bold text-gray-900">About {data.brand} at VapeHub</h2>
+          <h2 className="text-xl font-bold text-gray-900">About {data.brand} at Ausvapeking</h2>
           <p className="mt-3 text-sm leading-relaxed text-gray-600">{seo.whyBuy}</p>
 
           <h2 className="mb-4 mt-10 text-xl font-bold text-gray-900">{data.brand} — FAQ</h2>

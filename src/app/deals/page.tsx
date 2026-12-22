@@ -15,7 +15,7 @@ const maxDiscount = bundles.length ? Math.max(...bundles.map(discountPct)) : 0
 
 export const metadata: Metadata = {
   title: 'Vape Package Deals & Bundle Packs',
-  description: `Save up to ${maxDiscount}% on vape multi-packs at VapeHub — IGET, ALFAKHER, GUNNPOD and more in 3, 5, 10 & 20-packs. Fast AU shipping, free over $300.`,
+  description: `Save up to ${maxDiscount}% on vape multi-packs at Ausvapeking — IGET, ALFAKHER, GUNNPOD and more in 3, 5, 10 & 20-packs. Fast AU shipping, free over $300.`,
   alternates: { canonical: '/deals' },
 }
 
@@ -56,7 +56,7 @@ export default function DealsPage() {
   const dealsJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Vape package deals at VapeHub',
+    name: 'Vape package deals at Ausvapeking',
     itemListElement: deals.map((p, i) => ({
       '@type': 'ListItem',
       position: i + 1,

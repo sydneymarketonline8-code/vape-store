@@ -4,7 +4,7 @@ import { AdminSidebar } from '@/components/admin/admin-sidebar'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: { default: 'Admin', template: '%s · Admin · VapeHub' },
+  title: { default: 'Admin', template: '%s · Admin · Ausvapeking' },
   robots: { index: false },
 }
 

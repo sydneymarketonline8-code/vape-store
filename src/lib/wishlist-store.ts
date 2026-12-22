@@ -23,6 +23,10 @@ export const useWishlistStore = create<WishlistStore>()(
       isWishlisted: (id) => get().items.some(i => i.id === id),
       count: () => get().items.length,
     }),
+    // Deliberately still 'vapehub-wishlist' after the Ausvapeking rebrand:
+    // this is a localStorage key, and renaming it would silently empty the
+    // saved wishlist of every guest who has one. Same reason 'vapestore-cart'
+    // in store.ts keeps its own pre-rebrand name.
     { name: 'vapehub-wishlist' }
   )
 )

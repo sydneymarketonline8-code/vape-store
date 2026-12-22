@@ -22,7 +22,7 @@ const DESCRIPTORS: Record<string, string> = {
   IBUFF: 'iBuff is best known for its shisha-style high-puff disposables, popular for smooth, hookah-inspired flavours.',
   ONYX: 'ONYX offers a compact range of flavour-focused disposables stocked in Australia.',
   FLONQ: 'FLONQ is known for sleek, design-led disposable devices.',
-  VAPEHUB: 'VapeHub stocks a broad range of high-puff disposable flavours.',
+  AUSVAPEKING: 'Ausvapeking stocks a broad range of high-puff disposable flavours.',
   BANG: 'BANG offers very high-puff disposable devices for long-lasting use.',
   BIMO: 'BIMO is known for its Crystal-style high-puff disposables.',
   RELX: 'RELX is known for pod systems and disposable devices aimed at adult smokers switching to vaping.',

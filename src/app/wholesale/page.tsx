@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const WHOLESALE_BRANDS = ['IGET', 'ALFAKHER', 'GUNNPOD', 'HQD', 'ALIBARBAR', 'LOST MARY', 'KUZ', 'JNR']
 
 const steps: HowToStep[] = [
-  { name: 'Email us', text: 'Send your business details and the products you’re after to wholesale@vapehubvapesaustralia.com.' },
+  { name: 'Email us', text: 'Send your business details and the products you’re after to wholesale@ausvapeking.com.' },
   { name: 'Include your ABN', text: 'Add your ABN and business name so we can confirm you’re a registered Australian business.' },
   { name: 'Get a quote', text: 'Our team replies with trade pricing for the products and quantities you need.' },
   { name: 'Place your order', text: 'Confirm your order and pay via PayID or crypto; we dispatch from our Australian warehouse.' },
@@ -25,12 +25,12 @@ const BENEFITS = [
   { icon: Tag, title: 'Trade pricing', desc: 'Competitive per-unit rates that scale with volume.' },
   { icon: Package, title: 'Bulk packs', desc: 'Best-sellers in multi-unit packs at a lower per-device price.', href: '/deals', cta: 'Pack deals' },
   { icon: Truck, title: 'Fast dispatch', desc: 'Orders ship from our Australian warehouse, Australia-wide.' },
-  { icon: Boxes, title: 'Full range', desc: 'Access the same 2,000+ product catalogue, including multi-packs.' },
+  { icon: Boxes, title: 'Full range', desc: 'Access the same 500-product catalogue, including multi-packs.' },
 ]
 
 const faqs: Faq[] = [
-  { q: 'Does VapeHub supply vapes to retailers?', a: 'Yes. We supply convenience stores, tobacconists and registered Australian businesses with popular disposable, pod and pouch brands at trade pricing. Email wholesale@vapehubvapesaustralia.com with your business details for a quote.' },
-  { q: 'How do I apply for a wholesale account?', a: 'Email wholesale@vapehubvapesaustralia.com with your business name, ABN and the products you’re interested in. We’ll reply with trade pricing and how to place your first order.' },
+  { q: 'Does Ausvapeking supply vapes to retailers?', a: 'Yes. We supply convenience stores, tobacconists and registered Australian businesses with popular disposable, pod and pouch brands at trade pricing. Email wholesale@ausvapeking.com with your business details for a quote.' },
+  { q: 'How do I apply for a wholesale account?', a: 'Email wholesale@ausvapeking.com with your business name, ABN and the products you’re interested in. We’ll reply with trade pricing and how to place your first order.' },
   { q: 'What is the minimum order for wholesale?', a: 'Wholesale pricing is tied to volume, so minimums depend on the products and quantities. Tell us what you need in your enquiry and we’ll quote accordingly. (A $250 minimum applies to standard retail orders.)' },
   { q: 'How do I pay for a wholesale order?', a: 'Wholesale orders are paid by PayID or cryptocurrency, the same as retail orders. We confirm the details with you directly once your quote is accepted.' },
 ]
@@ -41,14 +41,14 @@ const serviceJsonLd = {
   name: 'Wholesale Vape Supply',
   serviceType: 'Wholesale vape supply',
   areaServed: { '@type': 'Country', name: 'Australia' },
-  provider: { '@type': 'Organization', name: 'VapeHub', url: SITE_URL },
+  provider: { '@type': 'Organization', name: 'Ausvapeking', url: SITE_URL },
   url: `${SITE_URL}/wholesale`,
 }
 
 export default function WholesalePage() {
   return (
     <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-      <PageSchema name="Bulk & Wholesale" slug="/wholesale" faqs={faqs} howTo={{ name: 'How to open an VapeHub wholesale account', steps }} />
+      <PageSchema name="Bulk & Wholesale" slug="/wholesale" faqs={faqs} howTo={{ name: 'How to open an Ausvapeking wholesale account', steps }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
       <Crumb name="Bulk & Wholesale" />
       <h1 className="text-3xl font-bold tracking-tight text-gray-900">Bulk &amp; Wholesale Vapes Australia</h1>
@@ -89,7 +89,7 @@ export default function WholesalePage() {
       <div className="rounded-2xl border border-gray-200 bg-white p-5">
         <HowToSteps steps={steps} />
         <p className="mt-4 text-sm text-gray-500">
-          Email <a href="mailto:wholesale@vapehubvapesaustralia.com" className="font-medium text-[#7C3AED] hover:underline">wholesale@vapehubvapesaustralia.com</a> to get started.
+          Email <a href="mailto:wholesale@ausvapeking.com" className="font-medium text-[#7C3AED] hover:underline">wholesale@ausvapeking.com</a> to get started.
         </p>
       </div>
 

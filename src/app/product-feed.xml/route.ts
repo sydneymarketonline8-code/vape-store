@@ -58,9 +58,9 @@ export async function GET() {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
   <channel>
-    <title>VapeHub</title>
+    <title>Ausvapeking</title>
     <link>${SITE_URL}</link>
-    <description>VapeHub product feed</description>
+    <description>Ausvapeking product feed</description>
 ${items}
   </channel>
 </rss>`

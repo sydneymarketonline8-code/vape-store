@@ -12,7 +12,7 @@ import { SITE_URL } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Shop All Vape Categories',
   description:
-    'Browse every category at VapeHub — disposables, pod systems, e-liquids & salts, nicotine pouches and accessories. Real stock, AU-wide shipping, age-verified checkout.',
+    'Browse every category at Ausvapeking — disposables, pod systems, e-liquids & salts, nicotine pouches and accessories. Real stock, AU-wide shipping, age-verified checkout.',
   alternates: { canonical: '/categories' },
 }
 
@@ -50,7 +50,7 @@ export default function CategoriesPage() {
   const itemListJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
-    name: 'Vape categories at VapeHub',
+    name: 'Vape categories at Ausvapeking',
     itemListElement: cats.map((c, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -62,15 +62,15 @@ export default function CategoriesPage() {
   const faqs = [
     {
       q: 'Where can I buy vapes online in Australia?',
-      a: `VapeHub (vapehubvapesaustralia.com) stocks over ${products.length.toLocaleString()} products across ${cats.length} categories with fast AU-wide shipping. Orders over $300 ship free, and checkout is age-verified (18+).`,
+      a: `Ausvapeking (ausvapeking.com) stocks over ${products.length.toLocaleString()} products across ${cats.length} categories with fast AU-wide shipping. Orders over $300 ship free, and checkout is age-verified (18+).`,
     },
     {
-      q: 'What vape categories does VapeHub stock?',
+      q: 'What vape categories does Ausvapeking stock?',
       a: `Disposable vapes, pod systems & kits, e-liquids & nicotine salts, nicotine pouches and accessories — ${cats.map(c => `${c.name} (${c.count})`).join(', ')}.`,
     },
     {
       q: 'Do I need to be over 18 to buy?',
-      a: 'Yes. VapeHub is an age-verified store and only sells to adults aged 18 and over, in line with Australian requirements. See our vaping laws page for details.',
+      a: 'Yes. Ausvapeking is an age-verified store and only sells to adults aged 18 and over, in line with Australian requirements. See our vaping laws page for details.',
     },
   ]
   const faqJsonLd = {
@@ -175,7 +175,7 @@ export default function CategoriesPage() {
                 <p className="mt-1 text-sm leading-relaxed text-gray-600">
                   {f.q.includes('over 18') ? (
                     <>
-                      Yes. VapeHub is an age-verified store and only sells to adults aged 18 and over, in line with
+                      Yes. Ausvapeking is an age-verified store and only sells to adults aged 18 and over, in line with
                       Australian requirements. See our{' '}
                       <Link href="/vaping-laws" className="text-[#7C3AED] hover:underline">vaping laws</Link> page for details.
                     </>

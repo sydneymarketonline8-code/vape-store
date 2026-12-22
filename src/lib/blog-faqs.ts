@@ -27,7 +27,7 @@ export const BLOG_FAQS: Record<string, Faq[]> = {
     { q: 'What are nicotine pouches?', a: 'Small, tobacco-free pouches placed between the upper lip and gum. Nicotine absorbs through the gum over 20–40 minutes, with no smoke, vapour, device or odour.' },
     { q: 'What strength nicotine pouch should a beginner start with?', a: 'Start at 6mg or lower regardless of how much you smoke or vape. Oral nicotine absorbs differently to inhaled nicotine, so a strength that feels mild in a vape can feel very strong as a pouch.' },
     { q: 'Are nicotine pouches legal in Australia?', a: 'Regulation of nicotine pouches in Australia has been changing and depends on how the product is supplied. Nicotine products are regulated nationally by the TGA and you must be 18 or older. Check the TGA and your state or territory health authority for the current position. This is general information, not legal advice.' },
-    { q: 'How many ZYN flavours do you stock?', a: 'We stock 29 ZYN varieties in strengths from 6mg to 16.5mg, covering mint, fruit, coffee and cinnamon profiles, alongside VELO, ZIMO, Juice Head, Mojo, Sesh, Ammo and Berserker.' },
+    { q: 'How many ZYN flavours do you stock?', a: 'We stock 6 ZYN varieties in strengths from 6mg to 16.5mg, covering mint, fruit, coffee and cinnamon profiles, alongside VELO, ZIMO, Juice Head, Mojo, Sesh, Ammo and Berserker.' },
   ],
   'zyn-flavours-strengths-guide-australia': [
     { q: 'What is the strongest ZYN available?', a: 'The strongest in our range is ZYN Cool Mint at 16.5mg per pouch. Most of the range sits between 6mg and 11mg.' },
@@ -78,7 +78,7 @@ export const BLOG_FAQS: Record<string, Faq[]> = {
   ],
   'fume-vape-australia-guide': [
     { q: 'How many puffs is a FUME Pro?', a: 'The FUME Pro line is rated at 30,000 puffs, the largest FUME we stock. The Eternity Turbo and Prime Zero lines are both rated at 20,000.' },
-    { q: 'Is FUME available in Australia?', a: 'Yes — we stock 51 FUME products across the Pro, Eternity Turbo and Prime Zero lines, held in Australia and dispatched within one business day.' },
+    { q: 'Is FUME available in Australia?', a: 'Yes — we stock 11 FUME products across the Pro, Eternity Turbo and Prime Zero lines, held in Australia and dispatched within one business day.' },
     { q: 'How much does a FUME vape cost?', a: 'Our FUME range starts at $14.99 per device, which makes it one of the better value-per-puff options at this capacity.' },
   ],
   'ibuff-shisha-vapes-australia-guide': [
@@ -97,7 +97,7 @@ export const BLOG_FAQS: Record<string, Faq[]> = {
     { q: 'Does GUNNPOD have a tobacco flavour?', a: 'Yes — Classic Tobacco in the original 2,000-puff line is one of the few genuine tobacco options in our range, which matters if you are switching from cigarettes.' },
   ],
   'lost-mary-alibarbar-australia-guide': [
-    { q: 'What is the Lost Mary MT35K Turbo?', a: 'Lost Mary’s current flagship in our range — 77 products from $14.99. Turbo models typically offer a switchable power mode, letting you choose between a cooler, longer-lasting output and a warmer, more intense one.' },
+    { q: 'What is the Lost Mary MT35K Turbo?', a: 'Lost Mary’s current flagship in our range — 15 products from $14.99. Turbo models typically offer a switchable power mode, letting you choose between a cooler, longer-lasting output and a warmer, more intense one.' },
     { q: 'How many puffs is an Alibarbar Ingot?', a: '9,000 puffs, priced from $19.99 — around a month of use for a moderate user, and about $2.22 per 1,000 puffs.' },
     { q: 'How do I spot a fake Lost Mary?', a: 'Genuine devices have sharp, correctly spelled packaging, verifiable security codes where provided, and flavour names matching the official line-up. Counterfeits often show blurred print or subtly wrong colours.' },
   ],
@@ -111,7 +111,7 @@ export const BLOG_FAQS: Record<string, Faq[]> = {
     { q: 'What is the most popular vape flavour in Australia?', a: 'Iced fruit, by a wide margin. Of our 1,711 disposables, 527 are fruit-led and 430 are ice-led — together about 56% of the range. Strawberry, mango and watermelon are the most common single fruits.' },
     { q: 'What does "ice" mean in a vape flavour?', a: 'Ice is not a flavour on its own — it is a cooling agent layered over a base flavour, so "Strawberry Ice" is strawberry plus cold. The cooling makes sweet flavours feel cleaner over a long session and smooths the throat hit, which is why it dominates high-capacity devices.' },
     { q: 'What is the difference between mint and ice flavours?', a: 'Mint is a genuine herbal flavour — peppermint is sharp and slightly medicinal, spearmint softer and sweeter. Ice is a cooling sensation with no taste of its own. An iced flavour is cold; a mint flavour tastes of mint.' },
-    { q: 'What is a hookah or shisha vape flavour?', a: 'Profiles from the Middle Eastern water-pipe tradition — double apple, Love 66 and mixed-fruit shisha blends. Double apple is the signature: sweet red apple with a liquorice-anise undertone. We stock 78 disposables in this family, mostly from iBuff and AL FAKHER.' },
+    { q: 'What is a hookah or shisha vape flavour?', a: 'Profiles from the Middle Eastern water-pipe tradition — double apple, Love 66 and mixed-fruit shisha blends. Double apple is the signature: sweet red apple with a liquorice-anise undertone. We stock 24 disposables in this family, with iBuff and JNR the deepest ranges.' },
     { q: 'Which vape flavour should a beginner start with?', a: 'A single iced fruit such as strawberry ice or mango ice, on a cheap 3,500–6,000 puff device. It is the lowest-risk combination: the profile most people settle on, at a price where disliking it costs you very little.' },
   ],
   'vape-battery-safety-and-charging-australia': [
@@ -151,7 +151,7 @@ export const BLOG_FAQS: Record<string, Faq[]> = {
   ],
   'best-value-vapes-under-20-australia': [
     { q: 'What is the cheapest vape in Australia?', a: 'Our range starts at $12.99, and 1,320 of our 1,711 disposables are under $20. But the cheapest device is rarely the cheapest way to vape — what matters is cost per 1,000 puffs, not the sticker price.' },
-    { q: 'What is the best value puff count under $20?', a: 'Generally the 5,000 to 8,000 puff range. Below about 3,500 puffs you pay a premium for a small device; above 10,000 you are usually over $20. We stock 159 products at 6,000 puffs, 81 at 5,000 and 82 at 8,000, so there is real choice in that band.' },
+    { q: 'What is the best value puff count under $20?', a: 'Generally the 5,000 to 8,000 puff range. Below about 3,500 puffs you pay a premium for a small device; above 10,000 you are usually over $20. We stock 38 products at 6,000 puffs, 16 at 5,000 and 18 at 8,000, so there is real choice in that band.' },
     { q: 'Is a cheap vape worth it?', a: 'For trying an unfamiliar flavour, occasional use, keeping a spare or rotating between profiles — yes. For daily vaping, no: a $12.99 device rated 1,800 puffs costs about $7.22 per 1,000 puffs, while a $22.99 device rated 12,000 puffs costs about $1.92.' },
     { q: 'How do you spot a fake vape?', a: 'Unusually cheap stock of a well-known brand is the classic signal. Genuine product has sharp, correctly spelled packaging, consistent colours, a verifiable security code where the manufacturer provides one, and flavour names matching the official line-up. Counterfeits often have blurred print or subtly wrong shades.' },
     { q: 'What is the cheapest way to vape long term?', a: 'If you know your flavour and vape daily, multi-packs take roughly 10–15% off the per-device price, and mix and match packs avoid committing to one flavour. Longer term, a refillable pod system is cheapest — the crossover usually arrives in the second or third month.' },

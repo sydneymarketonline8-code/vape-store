@@ -32,7 +32,7 @@ export async function generateMetadata({
 
   const seo = buildCollectionSeo(slug, collection.name, categoryStats(slug))
   return {
-    // `absolute` avoids the root template appending a second "— VapeHub".
+    // `absolute` avoids the root template appending a second "— Ausvapeking".
     title: { absolute: seo.metaTitle },
     description: seo.metaDescription,
     // Canonical points at the clean URL (no query params) to avoid duplicate
@@ -90,7 +90,7 @@ export default async function CollectionPage({
     name: seo.metaTitle,
     description: seo.metaDescription,
     url: `${SITE_URL}/collections/${slug}`,
-    isPartOf: { '@type': 'WebSite', name: 'VapeHub', url: SITE_URL },
+    isPartOf: { '@type': 'WebSite', name: 'Ausvapeking', url: SITE_URL },
   }
 
   const faqJsonLd = {
@@ -190,7 +190,7 @@ export default async function CollectionPage({
       {/* ── Why buy + FAQ ── */}
       <section aria-label={`About ${collection.name}`} className="py-12">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-xl font-bold text-gray-900">Why buy {collection.name.toLowerCase()} at VapeHub?</h2>
+          <h2 className="text-xl font-bold text-gray-900">Why buy {collection.name.toLowerCase()} at Ausvapeking?</h2>
           <p className="mt-3 text-sm leading-relaxed text-gray-600">{seo.whyBuy}</p>
 
           {seo.extraSections?.map(s => (
