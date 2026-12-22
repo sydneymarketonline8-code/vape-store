@@ -44,8 +44,8 @@ export async function generateMetadata({
   // scraped product copy (differentiation vs aussievapes.com.au). Distinct title
   // structure ("…— Buy Online Australia") + price/bundle-led description.
   const price = `$${product.price.toFixed(2)}`
-  const title = `${product.name} — Buy Online Australia | Ausvapeking`
-  const description = `Buy ${product.name} online at Ausvapeking — ${price}, with fast AU-wide shipping and multi-pack deals. Age-verified (18+).`
+  const title = `${product.name} — Buy Online Australia | VapeHub`
+  const description = `Buy ${product.name} online at VapeHub — ${price}, with fast AU-wide shipping and multi-pack deals. Age-verified (18+).`
   return {
     title: { absolute: title },
     description,

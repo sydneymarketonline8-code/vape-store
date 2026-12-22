@@ -45,20 +45,12 @@ const ENTITIES = {
 function decodeEntities(s) {
   return s.replace(/&[a-z0-9#]+;/gi, m => ENTITIES[m] ?? m)
 }
-// The house brand was renamed VAPEHUB -> AUSVAPEKING (2026-12-23). The source
-// CSV is a WooCommerce export that still says VAPEHUB, so rewrite it at the name
-// level: brand resolution, the slug and the tags are all derived from the name.
-function renameHouseBrand(n) {
-  return n.replace(/VAPEHUB/gi, 'AUSVAPEKING')
-}
-
 function cleanName(raw) {
   let n = decodeEntities(raw)
   n = n.replace(/ /g, ' ')          // literal non-breaking spaces
   n = n.split(/\s*\|\s*/)[0]             // drop SEO suffix: "… | IGET Australia"
   n = n.replace(/\s*[–-]\s*/g, ' - ')    // normalise dash spacing
   n = n.replace(/\s+/g, ' ').trim()      // collapse whitespace
-  n = renameHouseBrand(n)                // VAPEHUB -> AUSVAPEKING
   return n
 }
 
@@ -70,7 +62,7 @@ const KNOWN_BRANDS = [
   'FUNKY LAND', 'LUCKY WOLF', 'RIVAL BAR', 'BRISK BAR', 'WAKA SMASH',
   'JUICE HEAD', 'LOST MARY', 'GEEK BAR', 'VAPORESSO', 'GEEKVAPE',
   'MR FOG', 'ALIBARBAR', 'RABBEATS', 'X-QLUSIVE', 'CALIBARN', 'EBCREATE',
-  'AUSVAPEKING', 'DRAGBAR', 'GUNNPOD', 'PUFFMI', 'LEAFBAR', 'ZOOVOO', 'SEREIN',
+  'VAPEHUB', 'DRAGBAR', 'GUNNPOD', 'PUFFMI', 'LEAFBAR', 'ZOOVOO', 'SEREIN',
   'VAPSOLO', 'ADALYA', 'VEIIK', 'VOZOL', 'IBUFF', 'GOLIT', 'PANDA', 'PICCO',
   'FASTA', 'BANG', 'IGET', 'ELUX', 'RELX', 'YOOZ', 'OLIT', 'HIGO', 'BIMO',
   'PYRO', 'TESS', 'WAKA', 'HQD', 'JNR', 'KUZ', 'GROO', 'FISCO', 'WOTOFO',
@@ -334,81 +326,8 @@ for (const row of rows) {
   })
 }
 
-// ── Cap the catalogue ─────────────────────────────────────────────────────────
-// The storefront ships a curated 500 of the ~2,000 rows in the export. The cut
-// is proportional: the house brand is kept whole, every other brand keeps at
-// least one product (so no brand page is ever empty) and the remaining slots are
-// shared out in proportion to each brand's size, best-rated first. Raising this
-// number and re-running is all it takes to widen the range again.
-const CATALOGUE_LIMIT = 500
-const HOUSE_BRAND     = 'AUSVAPEKING'
-
-function capCatalogue(all, limit) {
-  if (all.length <= limit) return all
-
-  // Best first within a brand: featured, then rating, then review count.
-  const rank = (a, b) =>
-    Number(b.featured) - Number(a.featured) ||
-    b.rating - a.rating ||
-    b.reviewCount - a.reviewCount ||
-    a.slug.localeCompare(b.slug)
-
-  const byBrand = new Map()
-  all.forEach((product, i) => {
-    product.__i = i
-    if (!byBrand.has(product.brand)) byBrand.set(product.brand, [])
-    byBrand.get(product.brand).push(product)
-  })
-  for (const list of byBrand.values()) list.sort(rank)
-
-  const quota = new Map()
-  let budget  = limit
-
-  if (byBrand.has(HOUSE_BRAND)) {
-    const n = Math.min(byBrand.get(HOUSE_BRAND).length, budget)
-    quota.set(HOUSE_BRAND, n)
-    budget -= n
-  }
-
-  const rest = [...byBrand.keys()].filter(b => b !== HOUSE_BRAND)
-  for (const b of rest) {
-    if (budget <= 0) break
-    quota.set(b, 1)
-    budget--
-  }
-
-  // Largest-remainder apportionment of what is left.
-  const pool  = rest.reduce((n, b) => n + Math.max(0, byBrand.get(b).length - 1), 0)
-  const frac  = []
-  if (pool > 0 && budget > 0) {
-    for (const b of rest) {
-      if (!quota.has(b)) continue
-      const headroom = byBrand.get(b).length - 1
-      const share    = (headroom / pool) * budget
-      quota.set(b, quota.get(b) + Math.min(Math.floor(share), headroom))
-      frac.push([b, share - Math.floor(share)])
-    }
-  }
-
-  const total = () => [...quota.values()].reduce((a, c) => a + c, 0)
-  frac.sort((a, b) => b[1] - a[1])
-  for (let i = 0; total() < limit && frac.length && i < frac.length * 3; i++) {
-    const [b] = frac[i % frac.length]
-    if (quota.get(b) < byBrand.get(b).length) quota.set(b, quota.get(b) + 1)
-  }
-
-  const kept = []
-  for (const [b, list] of byBrand) kept.push(...list.slice(0, quota.get(b) ?? 0))
-  kept.sort((a, b) => a.__i - b.__i)
-  for (const product of kept) delete product.__i
-  return kept
-}
-
-const fullCount = products.length
-const catalogue = capCatalogue(products, CATALOGUE_LIMIT)
-
 // ── Write JSON data file (avoids TS "union too complex" on large literals) ────
-writeFileSync(JSON_PATH, JSON.stringify(catalogue, null, 2), 'utf-8')
+writeFileSync(JSON_PATH, JSON.stringify(products, null, 2), 'utf-8')
 
 // ── Write lightweight TypeScript wrapper ─────────────────────────────────────
 const ts = `import { Product } from '@/types'
@@ -427,7 +346,7 @@ writeFileSync(OUT_PATH, ts, 'utf-8')
 
 // ── Generate one self-hosted SVG placeholder per brand ───────────────────────
 const brandBySlug = new Map()
-for (const p of catalogue) {
+for (const p of products) {
   const fileSlug = slugify(p.brand) || 'product'
   if (!brandBySlug.has(fileSlug)) brandBySlug.set(fileSlug, p.brand)
 }
@@ -436,10 +355,10 @@ for (const [fileSlug, brand] of brandBySlug) {
   writeFileSync(resolve(PH_DIR, `${fileSlug}.svg`), brandSvg(brand), 'utf-8')
 }
 
-console.log(`✓ ${catalogue.length} of ${fullCount} products written to ${OUT_PATH} (cap ${CATALOGUE_LIMIT})`)
+console.log(`✓ ${products.length} products written to ${OUT_PATH}`)
 console.log(`  ${brandBySlug.size} brand placeholders written to ${PH_DIR}`)
 console.log(`  Featured brands: ${[...featuredBy].join(', ')}`)
 
 const cats = { disposables: 0, mods: 0, 'e-liquids': 0, pouches: 0, accessories: 0 }
-catalogue.forEach(p => cats[p.category]++)
+products.forEach(p => cats[p.category]++)
 console.log('  Category breakdown:', cats)

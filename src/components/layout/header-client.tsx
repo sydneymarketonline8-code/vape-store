@@ -16,7 +16,7 @@ import { MobileMenu } from './mobile-menu'
 
 function Logo({ className = '' }: { className?: string }) {
   return (
-    <Link href="/" className={`flex items-center gap-2 ${className}`} aria-label="Ausvapeking home">
+    <Link href="/" className={`flex items-center gap-2 ${className}`} aria-label="VapeHub home">
       <span className="flex h-9 w-9 shrink-0 items-center justify-center sm:h-10 sm:w-10">
         <svg viewBox="0 0 32 32" className="h-full w-full" aria-hidden="true">
           <defs>
@@ -41,7 +41,7 @@ function Logo({ className = '' }: { className?: string }) {
         </svg>
       </span>
       <span className="flex flex-col leading-none">
-        <span className="text-xl font-black tracking-tight text-primary sm:text-2xl">AUSVAPEKING</span>
+        <span className="text-xl font-black tracking-tight text-primary sm:text-2xl">VAPEHUB</span>
         <span className="hidden text-[11px] font-medium uppercase tracking-widest text-gray-400 sm:block">
           {SITE_TAGLINE}
         </span>

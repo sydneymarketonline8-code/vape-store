@@ -81,8 +81,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     image: post.cover_image ? [post.cover_image] : undefined,
     datePublished: post.published_at ?? undefined,
     dateModified: post.updated_at,
-    author: { '@type': post.author ? 'Person' : 'Organization', name: post.author ?? 'Ausvapeking' },
-    publisher: { '@type': 'Organization', name: 'Ausvapeking' },
+    author: { '@type': post.author ? 'Person' : 'Organization', name: post.author ?? 'VapeHub' },
+    publisher: { '@type': 'Organization', name: 'VapeHub' },
     mainEntityOfPage: `${SITE_URL}/blog/${slug}`,
   }
 
@@ -146,7 +146,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <div className="mt-12 rounded-2xl border border-[#7C3AED]/20 bg-violet-50/60 px-6 py-8 text-center">
         <h2 className="text-lg font-bold text-gray-900">Ready to shop?</h2>
         <p className="mx-auto mt-1 max-w-md text-sm text-gray-600">
-          500 products in stock in Australia, dispatched within one business day. Free shipping over $300.
+          2,000+ products in stock in Australia, dispatched within one business day. Free shipping over $300.
         </p>
         <div className="mt-5 flex flex-wrap justify-center gap-3">
           <Link href="/products" className="rounded-lg bg-[#7C3AED] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#6D28D9]">

@@ -7,26 +7,26 @@ import { whatsappLink } from '@/lib/site'
 export const metadata: Metadata = {
   title: 'Contact Us',
   description:
-    'Contact Ausvapeking — message us on WhatsApp or email for order help, product questions, returns and wholesale. Australian-based support.',
+    'Contact VapeHub — message us on WhatsApp or email for order help, product questions, returns and wholesale. Australian-based support.',
   alternates: { canonical: '/contact' },
 }
 
 const faqs: Faq[] = [
   {
-    q: 'How do I contact Ausvapeking?',
-    a: 'The fastest way is WhatsApp — tap the WhatsApp button on any page or message us directly. You can also email support@ausvapeking.com. Include your order number if your enquiry is about an existing order so we can help faster.',
+    q: 'How do I contact VapeHub?',
+    a: 'The fastest way is WhatsApp — tap the WhatsApp button on any page or message us directly. You can also email support@vapehubvapesaustralia.com. Include your order number if your enquiry is about an existing order so we can help faster.',
   },
   {
-    q: 'How quickly does Ausvapeking respond?',
+    q: 'How quickly does VapeHub respond?',
     a: 'We reply to WhatsApp and email enquiries as quickly as we can, usually within one Australian business day. WhatsApp is typically the quickest.',
   },
   {
-    q: 'Does Ausvapeking have a phone number?',
+    q: 'Does VapeHub have a phone number?',
     a: 'We handle support through WhatsApp and email rather than a phone line, so there is a written record of your enquiry and order details. WhatsApp is the best way to reach us quickly.',
   },
   {
     q: 'How do I pay for my order?',
-    a: 'Ausvapeking accepts PayID and cryptocurrency. After you place an order, use the WhatsApp button to confirm your payment method and receive the payment details, and we lock your order in. We do not store card details or offer buy-now-pay-later.',
+    a: 'VapeHub accepts PayID and cryptocurrency. After you place an order, use the WhatsApp button to confirm your payment method and receive the payment details, and we lock your order in. We do not store card details or offer buy-now-pay-later.',
   },
 ]
 
@@ -48,7 +48,7 @@ export default function ContactPage() {
         <span className="text-gray-600">Contact</span>
       </nav>
 
-      <h1 className="text-3xl font-bold tracking-tight text-gray-900">Contact Ausvapeking</h1>
+      <h1 className="text-3xl font-bold tracking-tight text-gray-900">Contact VapeHub</h1>
       <p className="mt-3 max-w-2xl leading-relaxed text-gray-500">
         Questions about an order, a product, payment or wholesale? Our Australian-based team is here to help by WhatsApp or email — usually within one business day.
       </p>
@@ -56,7 +56,7 @@ export default function ContactPage() {
       {/* Contact method cards */}
       <div className="mt-8 grid gap-4 sm:grid-cols-2">
         <a
-          href={whatsappLink('Hi Ausvapeking, I have a question.')}
+          href={whatsappLink('Hi VapeHub, I have a question.')}
           target="_blank"
           rel="noopener noreferrer"
           className="group flex items-start gap-4 rounded-2xl border border-gray-200 bg-white p-5 transition-all hover:border-[#7C3AED] hover:shadow-sm"
@@ -70,7 +70,7 @@ export default function ContactPage() {
           </span>
         </a>
         <a
-          href="mailto:support@ausvapeking.com"
+          href="mailto:support@vapehubvapesaustralia.com"
           className="group flex items-start gap-4 rounded-2xl border border-gray-200 bg-white p-5 transition-all hover:border-[#7C3AED] hover:shadow-sm"
         >
           <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-violet-50">
@@ -78,7 +78,7 @@ export default function ContactPage() {
           </span>
           <span className="min-w-0">
             <span className="block text-sm font-semibold text-gray-900">Email</span>
-            <span className="mt-0.5 block truncate text-sm text-gray-500 group-hover:text-[#7C3AED]">support@ausvapeking.com</span>
+            <span className="mt-0.5 block truncate text-sm text-gray-500 group-hover:text-[#7C3AED]">support@vapehubvapesaustralia.com</span>
           </span>
         </a>
       </div>

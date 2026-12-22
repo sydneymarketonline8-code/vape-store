@@ -15,15 +15,7 @@
 // if it were ever re-registered by someone else they could sign up with that
 // address and be granted admin instantly. Never allowlist a domain you do not
 // control.
-// Both domains are listed during the Ausvapeking migration. The live admin
-// account is still info@vapehubvapesaustralia.com in Supabase Auth, so dropping
-// it would remove the allowlist safety net and hide the UI's admin entry points
-// until that account's email is changed. Both domains are ours, which is what
-// makes listing both safe — drop the vapehubvapesaustralia.com pair once the
-// Supabase Auth account has been moved to @ausvapeking.com.
 export const ADMIN_EMAILS = [
-  'info@ausvapeking.com',
-  'admin@ausvapeking.com',
   'info@vapehubvapesaustralia.com',
   'admin@vapehubvapesaustralia.com',
 ]

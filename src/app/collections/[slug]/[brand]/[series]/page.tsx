@@ -79,7 +79,7 @@ export default async function SeriesPage({
     name: seo.metaTitle,
     description: seo.metaDescription,
     url: `${SITE_URL}/collections/${slug}/${brand}/${series}`,
-    isPartOf: { '@type': 'WebSite', name: 'Ausvapeking', url: SITE_URL },
+    isPartOf: { '@type': 'WebSite', name: 'VapeHub', url: SITE_URL },
   }
   const faqJsonLd = {
     '@context': 'https://schema.org',

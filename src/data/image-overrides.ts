@@ -7,7 +7,7 @@
  * Use /public paths or Supabase storage (already allow-listed in next.config); any
  * other remote host must be added to images.remotePatterns.
  *
- * The entries below are REPRESENTATIVE photos: the products that had only a
+ * The entries below are REPRESENTATIVE photos: the 141 products that had only a
  * brand placeholder now borrow a real photo from a sibling in the same device line
  * (same model, flavour artwork may differ). Replace any with the exact product photo
  * when you have it.

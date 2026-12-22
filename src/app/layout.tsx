@@ -19,18 +19,18 @@ const sora = Sora({ subsets: ['latin'], display: 'swap', variable: '--font-sora'
 // Positioning is deliberately differentiated from the sibling site aussievapes.com.au
 // (which owns the "Australia's #1 / largest range" angle) to avoid SEO cannibalisation.
 // This site leads with deals / bundles / bulk packs.
-const DEFAULT_TITLE = 'Ausvapeking — Vape Deals, Bundles & Bulk Packs Australia'
+const DEFAULT_TITLE = 'VapeHub — Vape Deals, Bundles & Bulk Packs Australia'
 const DEFAULT_DESC =
-  'Save more with multi-pack bundles and bulk vape deals at Ausvapeking — disposables, pods, e-liquids and nicotine pouches. Buy more, save more, with fast AU-wide shipping.'
+  'Save more with multi-pack bundles and bulk vape deals at VapeHub — disposables, pods, e-liquids and nicotine pouches. Buy more, save more, with fast AU-wide shipping.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default: DEFAULT_TITLE,
-    template: '%s — Ausvapeking',
+    template: '%s — VapeHub',
   },
   description: DEFAULT_DESC,
-  applicationName: 'Ausvapeking',
+  applicationName: 'VapeHub',
   alternates: { canonical: '/' },
   // Verification tokens are per-property (per-domain). The old ones belonged to
   // the suspended vapesau.com.au property and are dead, so they were removed.
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_AU',
-    siteName: 'Ausvapeking',
+    siteName: 'VapeHub',
     url: SITE_URL,
     title: DEFAULT_TITLE,
     description: DEFAULT_DESC,
